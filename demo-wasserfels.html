@@ -3,43 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Restaurant Wasserfels — Stein am Rhein</title>
-<meta name="description" content="Restaurant Wasserfels in Stein am Rhein: italienische Küche direkt am Rheinufer bei der Schifflände.">
+<title>Restaurant Wasserfels — 8260 Stein am Rhein</title>
+<meta name="description" content="Restaurant Wasserfels in 8260 Stein am Rhein: Restaurant. Italienische Küche direkt am Rheinufer bei der Schifflände, familiengeführt und mitten in Stein am Rhein.">
 <style>
-body{margin:0;font:16px/1.6 system-ui,Arial;color:#17212b;background:#f4f7fa}
-.wrap{max-width:880px;margin:auto;padding:24px}
-.hero{background:#14507a;color:#fff;border-radius:18px;padding:44px 28px;text-align:center}
-.hero h1{margin:.1em 0}.hero p{opacity:.93}
-.btn{display:inline-block;margin:8px 6px;padding:12px 20px;border-radius:999px;background:#ffb703;color:#17212b;font-weight:700;text-decoration:none}
-.btn.alt{background:#fff}
-.card{background:#fff;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-h2{margin-top:0;color:#14507a}footer{color:#778;text-align:center;font-size:14px}
-ul{margin:.4em 0}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,'Segoe UI',Arial;color:#222;background:#f7f5f1}
+.top{position:sticky;top:0;background:rgba(20,18,16,.92);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 18px;z-index:5}
+.top b{letter-spacing:.3px}.top a{background:#f2b544;color:#191510;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+.hero{position:relative;color:#fff}
+.hero img{width:100%;height:min(58vh,520px);object-fit:cover;display:block}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.62));display:flex;flex-direction:column;justify-content:flex-end;padding:34px 22px}
+.hero h1{font-size:clamp(30px,6vw,52px);margin:.1em 0;line-height:1.1}
+.hero p{margin:.2em 0;font-size:clamp(15px,2.6vw,20px)}
+.btnrow a{display:inline-block;margin:12px 8px 0 0;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none}
+.btn1{background:#14507a;color:#fff}.btn2{background:#fff;color:#191510}
+.wrap{max-width:920px;margin:auto;padding:26px 20px}
+.card{background:#fff;border-radius:18px;padding:26px;margin:20px 0;box-shadow:0 4px 24px rgba(30,20,10,.08)}
+h2{color:#14507a;margin:.1em 0 .5em;font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.chip{border:1px solid #eadfd2;border-radius:14px;padding:16px;background:#fffdf9;font-weight:650}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px}.gal img{width:100%;height:230px;object-fit:cover;border-radius:14px}
+@media(max-width:640px){.gal{grid-template-columns:1fr}}
+.bigbtn{display:block;text-align:center;background:#14507a;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px;border-radius:14px;margin-top:14px}
+.map{color:#14507a;font-weight:700}
+footer{text-align:center;color:#8a8178;font-size:13px;padding:10px 0 34px}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="top"><b>Restaurant Wasserfels</b><a href="tel:+41527412236">Anrufen</a></div>
 <header class="hero">
+<img src="https://wasserfels.ch/images/wasserfels_innen_144_7-320.jpg" alt="Restaurant Wasserfels" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80'">
+<div class="ov">
+<p style="letter-spacing:2px;text-transform:uppercase;font-size:13px">Restaurant</p>
 <h1>Restaurant Wasserfels</h1>
-<p>Italienische Küche direkt am Rheinufer — bei der Schifflände in Stein am Rhein.</p>
-<a class="btn" href="tel:+41527412236">📞 052 741 22 36</a>
-<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Restaurant+Wasserfels+Schiffl%C3%A4ndi+8+8260+Stein+am+Rhein" target="_blank" rel="noopener">📍 Anfahrt</a>
-</header>
-<section class="card">
-<h2>Willkommen</h2>
-<p>Familiengeführt und mitten im mittelalterlichen Stein am Rhein gelegen: Bei uns geniessen Sie Pizza, Pasta und italienische Spezialitäten mit Blick auf den Rhein — ein idealer Ort für Mittagessen, Abendessen und Gruppen.</p>
-</section>
-<section class="card">
-<h2>Öffnungszeiten</h2>
-<ul>
-<li>Montag – Sonntag: 09.00 – 23.00 Uhr</li>
-</ul>
-<h2>Kontakt &amp; Adresse</h2>
-<p><strong>Restaurant Wasserfels</strong><br>Schiffländi 8<br>8260 Stein am Rhein</p>
-<p>Telefon: <a href="tel:+41527412236">052 741 22 36</a></p>
-<p><a class="btn" href="tel:+41527412236">Jetzt anrufen / reservieren</a></p>
-</section>
-<footer>Restaurant Wasserfels · Stein am Rhein</footer>
+<p>Schiffländi 8 · 8260 Stein am Rhein</p>
+<div class="btnrow">
+<a class="btn1" href="tel:+41527412236">📞 Anrufen</a>
+<a class="btn2" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant%20Wasserfels%20Schiffl%C3%A4ndi%208%208260%20Stein%20am%20Rhein" target="_blank" rel="noopener">📍 Route anzeigen</a>
 </div>
+</div>
+</header>
+<main class="wrap">
+<section class="card">
+<h2>Willkommen bei Restaurant Wasserfels</h2>
+<p>Italienische Küche direkt am Rheinufer bei der Schifflände, familiengeführt und mitten in Stein am Rhein.</p>
+</section>
+<section class="card">
+<h2>Unsere Angebote</h2>
+<div class="grid">
+<div class="chip">✓ Pizza &amp; Pasta</div>
+<div class="chip">✓ Direkt am Rhein</div>
+<div class="chip">✓ Für Gruppen geeignet</div>
+</div>
+</section>
+<section class="card">
+<h2>Eindrücke</h2>
+<div class="gal">
+<img src="https://wasserfels.ch/images/wasserfels_aussen_144_5-320.jpg" alt="Eindruck Restaurant Wasserfels" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80'">
+<img src="https://wasserfels.ch/images/wasserfels_innen_144_7-320.jpg" alt="Restaurant Wasserfels Ambiente" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80'">
+</div>
+</section>
+<section class="card">
+<h2>Kontakt &amp; Anfahrt</h2>
+<p><strong>Restaurant Wasserfels</strong><br>Schiffländi 8<br>8260 Stein am Rhein</p>
+<p>Telefon: <a href="tel:+41527412236">+41 52 741 22 36</a></p><p>E-Mail: <a href="mailto:wasserfels1@bluewin.ch">wasserfels1@bluewin.ch</a></p>
+<a class="bigbtn" href="tel:+41527412236">Jetzt anrufen · +41 52 741 22 36</a>
+<p style="margin-top:14px"><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant%20Wasserfels%20Schiffl%C3%A4ndi%208%208260%20Stein%20am%20Rhein" target="_blank" rel="noopener">In Google Maps öffnen →</a></p>
+</section>
+</main>
+<footer>Restaurant Wasserfels · 8260 Stein am Rhein · Demo-Website</footer>
 </body>
 </html>
